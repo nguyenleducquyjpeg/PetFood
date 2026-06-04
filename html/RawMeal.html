@@ -1,0 +1,476 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <meta name="description" content="">
+    <meta name="author" content="">
+
+    <title>Product Detail</title>
+
+    <!-- CSS FILES -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100;300;400;700;900&display=swap" rel="stylesheet">
+
+    <link href="../css/bootstrap.min.css" rel="stylesheet">
+    <link href="../css/bootstrap-icons.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="../css/slick.css" />
+
+    <link href="../css/style.css" rel="stylesheet">
+
+</head>
+
+<body>
+
+    <section class="preloader">
+        <div class="spinner">
+            <span class="sk-inner-circle"></span>
+        </div>
+    </section>
+
+    <main>
+        <nav class="navbar navbar-expand-lg">
+            <div class="container">
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                    aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <a class="navbar-brand" href="../html/index.html">
+                    <strong><span>PetFood</span> Shop</strong>
+                </a>
+                <div class="d-lg-none">
+                    <a href="../html/sign-in.html" class="bi-person custom-icon me-3"></a>
+
+                    <a href="../html/product-detail.html" class="bi-bag custom-icon"></a>
+                </div>
+
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav mx-auto">
+                        <li class="nav-item">
+                            <a class="nav-link" href="../html/index.html">Home</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link " href="../html/about.html">Story</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="../html/products.html">Products</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="../html/faq.html">FAQs</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="../html/contact.html">Contact</a>
+                        </li>
+                    </ul>
+
+                    <div class="d-none d-lg-block">
+                        <a href="../html/sign-in.html" class="bi-person custom-icon me-3"></a>
+
+                        <a href="#" class="bi-bag custom-icon" onclick="openCart(event)"></a>
+                    </div>
+                </div>
+            </div>
+        </nav>
+        <header class="site-header section-padding d-flex justify-content-center align-items-center">
+            <div class="container">
+                <div class="row">
+
+                    <div class="col-lg-10 col-12">
+                        <h1>
+                            <span class="d-block text-primary">We provide you</span>
+                            <span class="d-block text-dark">PetFood products</span>
+                        </h1>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <section class="product-detail section-padding">
+            <div class="container">
+                <div class="row">
+
+                    <div class="col-lg-6 col-12">
+                        <div class="product-thumb">
+                            <img src="../images/product-3.jpg" class="img-fluid product-image" alt="">
+                        </div>
+                    </div>
+
+                    <div class="col-lg-6 col-12">
+                        <div class="product-info d-flex">
+                            <div>
+                                <h2 class="product-title mb-0">Raw Meals - THE RAW
+                                    BRAND</h2>
+
+                                <p class="product-p">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Ut
+                                    omnis sed repudiandae! Iste placeat nostrum unde necessitatibus delectus
+                                    blanditiis fuga odit magni eos culpa</p>
+                            </div>
+
+                            <small class="product-price text-muted ms-auto mt-auto mb-5">$45</small>
+                        </div>
+
+                        <div class="product-description">
+
+                            <strong class="d-block mt-4 mb-2">Description</strong>
+
+                            <p class="lead mb-5">Lorem ipsum, dolor sit amet consectetur adipisicing elit. Ab officiis
+                                voluptatem reprehenderit nam eaque, debitis, quasi natus enim, tempore velit autem
+                                dignissimos. Adipisci cumque iure perferendis possimus excepturi expedita mollitia.</p>
+                        </div>
+
+                        <div class="product-cart-thumb row">
+
+                            <div class="col-lg-12 col-12 mt-4 mt-lg-0">
+                                <button type="button" class="btn custom-btn cart-btn" data-bs-toggle="modal"
+                                    data-bs-target="#cartModal">
+                                    Add to Cart!
+                                </button>
+
+                            </div>
+
+                            <p>
+                                <a href="#" class="product-additional-link">Details</a>
+
+                                <a href="#" class="product-additional-link">Delivery and Payment</a>
+                            </p>
+                        </div>
+
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <section class="related-product section-padding border-top">
+            <div class="container">
+                <div class="row">
+
+                    <div class="col-12">
+                        <h3 class="mb-5">You might also like</h3>
+                    </div>
+
+                    <div class="col-lg-4 col-12 mb-3">
+                        <div class="product-thumb">
+                            <a href="../html/product-detail.html">
+                                <img src="../images/product-1.jpg" class="img-fluid product-image" alt="">
+                            </a>
+
+                            <div class="product-top d-flex">
+                                <span class="product-alert me-auto">New arrival</span>
+
+                                <a href="#" class="bi-heart-fill product-icon"></a>
+                            </div>
+
+                            <div class="product-info d-flex">
+                                <div>
+                                    <h5 class="product-title mb-0">
+                                        <a href="../html/product-detail.html" class="product-title-link">Wellness
+                                            Core</a>
+                                    </h5>
+
+                                    <p class="product-p">Lorem ipsum dolor sit amet consectetur adipisicing elit. Libero
+                                        veritatis, adipisci veniam error doloremque</p>
+                                </div>
+
+                                <small class="product-price text-muted ms-auto mt-auto mb-5">$25</small>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-4 col-12 mb-3">
+                        <div class="product-thumb">
+                            <a href="../html/RawBootsMixer.html">
+                                <img src="../images/product-2.jpg" class="img-fluid product-image" alt="">
+                            </a>
+
+                            <div class="product-top d-flex">
+                                <span class="product-alert">Low Price</span>
+
+                                <a href="#" class="bi-heart-fill product-icon ms-auto"></a>
+                            </div>
+
+                            <div class="product-info d-flex">
+                                <div>
+                                    <h5 class="product-title mb-0">
+                                        <a href="../html/product-detail.html" class="product-title-link">Raw BootsMixer
+                                            - THE
+                                            RAW
+                                            BRAND</a>
+                                    </h5>
+
+                                    <p class="product-p">Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                                        Repellat voluptates praesentium eveniet reprehenderit optio, odit mollitia
+                                        molestias harum</p>
+                                </div>
+
+                                <small class="product-price text-muted ms-auto mt-auto mb-5" id="product-price">$35</small>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-4 col-12">
+                        <div class="product-thumb">
+                            <a href="../html/RawMeal.html">
+                                <img src="../images/product-3.jpg" class="img-fluid product-image" alt="">
+                            </a>
+
+                            <div class="product-top d-flex">
+                                <a href="#" class="bi-heart-fill product-icon ms-auto"></a>
+                            </div>
+
+                            <div class="product-info d-flex">
+                                <div>
+                                    <h5 class="product-title mb-0">
+                                        <a href="../html/product-detail.html" class="product-title-link">Raw Meals - THE
+                                            RAW
+                                            BRAND</a>
+                                    </h5>
+
+                                    <p class="product-p">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Ut
+                                        omnis sed repudiandae! Iste placeat nostrum unde necessitatibus delectus
+                                        blanditiis fuga odit magni eos culpa</p>
+                                </div>
+
+                                <small class="product-price text-muted ms-auto mt-auto mb-5">$45</small>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <div class="row">
+
+                <div class="col-lg-3 col-10 me-auto mb-4">
+                    <h4 class="text-white mb-3"><a href="../html/index.html">PetFood</a> Shop</h4>
+                    <p class="copyright-text text-muted mt-lg-5 mb-4 mb-lg-0">Copyright © 2022 <strong>PetFood
+                            Shop</strong></p>
+                    <br>
+                    <p class="copyright-text">Designed by <a href="#" target="_blank">Group10</a></p>
+                </div>
+
+                <div class="col-lg-5 col-8">
+                    <h5 class="text-white mb-3">Sitemap</h5>
+
+                    <ul class="footer-menu d-flex flex-wrap">
+                        <li class="footer-menu-item"><a href="../html/about.html" class="footer-menu-link">Story</a>
+                        </li>
+
+                        <li class="footer-menu-item"><a href="../html/products.html"
+                                class="footer-menu-link">Products</a></li>
+
+                        <li class="footer-menu-item"><a href="#" class="footer-menu-link">Privacy policy</a></li>
+
+                        <li class="footer-menu-item"><a href="../html/faq.html" class="footer-menu-link">FAQs</a></li>
+
+                        <li class="footer-menu-item"><a href="../html/contact.html" class="footer-menu-link">Contact</a>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="col-lg-3 col-4">
+                    <h5 class="text-white mb-3">Social</h5>
+
+                    <ul class="social-icon">
+
+                        <li><a href="https://www.youtube.com/@WhitworthMedia" class="social-icon-link bi-youtube"></a>
+                        </li>
+
+                        <li><a href="#" class="social-icon-link bi-whatsapp"></a></li>
+
+                        <li><a href="#" class="social-icon-link bi-instagram"></a></li>
+
+                        <li><a href="#" class="social-icon-link bi-skype"></a></li>
+                    </ul>
+                </div>
+
+            </div>
+        </div>
+    </footer>
+    <!-- Modal -->
+    <div class="modal fade" id="cartModal" tabindex="-1" aria-labelledby="cartModalLabel" aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="cartModalLabel">Information</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <form id="cartForm">
+                        <div class="mb-3">
+                            <label for="phone" class="form-label">Telephone: </label>
+                            <input type="tel" class="form-control" id="phone" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="address" class="form-label">Address: </label>
+                            <textarea class="form-control" id="address" rows="3" required></textarea>
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label">Product:</label>
+                            <p>Wellness Core - $25</p>
+                        </div>
+                        <div class="mb-3">
+                            <label for="quantity" class="form-label">Quantity: </label>
+                            <select class="form-select" id="quantity">
+                                <option value="1" selected>1</option>
+                                <option value="2">2</option>
+                                <option value="3">3</option>
+                                <option value="4">4</option>
+                                <option value="5">5</option>
+                            </select>
+                        </div>
+                    </form>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Continue</button>
+                    <button type="button" class="btn btn-primary" id="checkoutBtn">Checkout</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast Notification -->
+    <div class="toast-container position-fixed bottom-0 end-0 p-3" style="z-index: 1055;">
+        <div id="checkoutToast" class="toast" role="alert" aria-live="assertive" aria-atomic="true">
+            <div class="toast-header">
+                <strong class="me-auto">Notice!!</strong>
+                <small>Donee!!!!</small>
+                <button type="button" class="btn-close" data-bs-dismiss="toast" aria-label="Đóng"></button>
+            </div>
+            <div class="toast-body">
+                Thank you for your buying!
+            </div>
+        </div>
+        <div id="errorToast" class="toast" role="alert" aria-live="assertive" aria-atomic="true">
+            <div class="toast-header">
+                <strong class="me-auto text-danger">Error</strong>
+                <small>Right now!!</small>
+                <button type="button" class="btn-close" data-bs-dismiss="toast" aria-label="Đóng"></button>
+            </div>
+            <div class="toast-body">
+                Please fill all the requirement text!!
+            </div>
+        </div>
+    </div>
+
+
+    <div id="cart-tab" class="cart-tab">
+        <div class="cart-header">
+            <h4>Giỏ hàng</h4>
+            <button class="close-btn" onclick="closeCart()">✖</button>
+        </div>
+        <div class="cart-body">
+            <ul id="cart-items">
+                <li>Chưa có sản phẩm nào</li>
+            </ul>
+        </div>
+    </div>
+
+
+    <!-- JAVASCRIPT FILES -->
+    <script src="../js/jquery.min.js"></script>
+    <script src="../js/bootstrap.bundle.min.js"></script>
+    <script src="../js/Headroom.js"></script>
+    <script src="../js/jQuery.headroom.js"></script>
+    <script src="../js/slick.min.js"></script>
+    <script src="../js/custom.js"></script>
+    <script src="../js/app.js"></script>
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+    let cart = JSON.parse(localStorage.getItem("cart")) || [];
+
+    
+    function updateCart() {
+        localStorage.setItem("cart", JSON.stringify(cart));
+        renderCart();
+    }
+
+   
+    function renderCart() {
+        let cartContainer = document.getElementById("cart-items");
+        let totalPriceElement = document.getElementById("product-price");
+        cartContainer.innerHTML = "";
+
+        let totalPrice = 0;
+        cart.forEach((item, index) => {
+            totalPrice += item.price * item.quantity;
+            cartContainer.innerHTML += 
+        `<div class="cart-item d-flex justify-content-between align-items-center">
+            <img src="${item.image}" alt="${item.name}" class="cart-item-image" style="width:50px;height:50px;">
+            <div>
+                <p class="cart-item-name">${item.name}</p>
+                <p class="cart-item-price">${item.price} x ${item.quantity} = $${item.price * item.quantity}</p>
+            </div>
+            <button class="btn btn-danger btn-sm" onclick="removeFromCart(${index})">Remove</button>
+        </div>`
+    ;
+        });
+
+        totalPriceElement.innerText = `Total: $${totalPrice}`;
+    }
+
+   
+    window.removeFromCart = function (index) {
+        cart.splice(index, 1);
+        updateCart();
+    };
+
+    
+    let checkoutBtn = document.getElementById("checkoutBtn");
+    
+        if (checkoutBtn) {
+            checkoutBtn.addEventListener("click", function () {
+              
+                let phone = document.getElementById("phone")?.value;
+                let address = document.getElementById("address")?.value;
+                let quantityInput = document.getElementById("quantity");
+                let quantity = quantityInput ? parseInt(quantityInput.value) : NaN;
+    
+                if (!phone || !address || isNaN(quantity) || quantity <= 0) {
+                    alert(" Vui lòng nhập đầy đủ thông tin và số lượng hợp lệ.");
+                    return;
+                }
+    
+                let product = {
+                    name: "Raw Meal",
+                    price: 35,
+                    quantity: quantity,
+                    image: "../images/product-3.jpg",
+                };
+    
+                cart.push(product);
+                updateCart();
+    
+               
+                alert(" Đơn hàng của bạn đã được đặt thành công!");
+    
+               
+                let cartModal = new bootstrap.Modal(document.getElementById('cartModal'));
+                cartModal.hide();
+            });
+        }
+    
+        renderCart();
+    });
+    </script>
+   
+
+</body>
+
+</html>
