@@ -104,8 +104,7 @@ Sau đó:
 ---
 
 ## 👩‍💻 Author
-
-**Oanh Trần**
+Duc Quy
 Frontend Developer (Student)
 
 
